@@ -31,7 +31,6 @@ All logic is implemented in C using a state machine approach.
 
 ## 🔧 Key Components  
 - `/tmp/proxval.txt`: Shared file for proximity data from I2C reader  
-- `/dev/pinet`: Optional character device used for ioctl-based data exchange  
 - **`prox_reader.c`**: Userspace I2C driver writes proximity values to file  
 - **`rx_client.c`**: Client state machine CAN receiver and GPIO controller  
 - **`tx_server.c`**: Server state machine CAN transmitter and LED controller  
