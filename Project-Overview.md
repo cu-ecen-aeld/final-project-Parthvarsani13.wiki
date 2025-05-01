@@ -69,17 +69,7 @@ This project implements a **bidirectional proximity-based alert system** using t
 
 ---
 
-## ✅ Status
-
-- [x] Proximity data reliably captured
-- [x] CAN messages sent and received
-- [x] State machines tested and verified
-- [x] GPIO LEDs working on both ends
-- [x] ACK logic implemented and confirmed
-
----
-
-*Maintained by:* **[Your Name]**  
+*Maintained by:* **Parth Varsani**  
 *Final Project — ECEN 5713: Advanced Embedded Software Development | CU Boulder*
 
 ---
