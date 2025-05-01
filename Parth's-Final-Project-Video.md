@@ -1,5 +1,5 @@
 # 🎥 Video Link  
-📽️ *[Upload to Google Drive / YouTube and paste your link here]*
+📽️ *[Video Link](https://drive.google.com/file/d/1xozNTdwc28-Kq0yR_Rn5ONJfCglY9uLd/view?usp=drive_link)*
 
 ---
 
