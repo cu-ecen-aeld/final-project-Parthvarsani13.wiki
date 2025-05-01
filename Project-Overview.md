@@ -69,6 +69,16 @@ This project implements a **bidirectional proximity-based alert system** using t
 
 ---
 
+## ✅ Status
+
+- ❌ Bidirectional handshake (client-to-server) **not working as expected** due to potential pipe synchronization or CAN reception issues on server side
+- ✅ One-way communication confirmed to be **working reliably**
+  - Server detects proximity → sends CAN message → client turns ON LED
+  - Client detects local proximity → turns OFF LED
+- 🎯 Project goal achieved through unidirectional proximity-triggered signaling
+
+---
+
 *Maintained by:* **Parth Varsani**  
 *Final Project — ECEN 5713: Advanced Embedded Software Development | CU Boulder*
 
